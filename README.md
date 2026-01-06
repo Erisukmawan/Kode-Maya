@@ -35,7 +35,6 @@ User       : wbngixxd
 Password   : KodeMayaBangkit#321
 ```
 
-
 ### Admin
 - [x] Admin Dashboard
 - [x] Review Pesanan
@@ -63,6 +62,19 @@ Password   : KodeMayaBangkit#321
 - [x] Keuangan Dashboard
 - [x] Rekap Keuangan
       
-## Note
-- Backup db otomatis mingguan (buat server)
-- Settings buat auto backup db ada di app/Console/Kernel.php#L16
+### Screenshot
+<img src="./images/lp-1.png" width="400" alt="Landing-Page"></a></p>
+<img src="./images/lp-2.png" width="400" alt="Landing-Page"></a></p>
+<img src="./images/lp-3.png" width="400" alt="Landing-Page"></a></p>
+<img src="./images/llp-4.png" width="400" alt="Landing-Page"></a></p>
+<img src="./images/dashboard-admin" width="400" alt="Landing-Page"></a></p>
+<img src="./images/chatting.png" width="400" alt="Landing-Page"></a></p>
+<img src="./images/contract.png" width="400" alt="Landing-Page"></a></p>
+<img src="./images/create-project-customer.png" width="400" alt="Landing-Page"></a></p>
+<img src="./images/halaman-penyerahan-project.png" width="400" alt="Landing-Page"></a></p>
+<img src="./images/dashboard-customer.png" width="400" alt="Landing-Page"></a></p>
+<img src="./images/list-payment.png" width="400" alt="Landing-Page"></a></p>
+<img src="./images/list-pemesanan-mentor.png" width="400" alt="Landing-Page"></a></p>
+<img src="./images/login.png" width="400" alt="Landing-Page"></a></p>
+<img src="./images/register.png" width="400" alt="Landing-Page"></a></p>
+<img src="./images/profile.png" width="400" alt="Landing-Page"></a></p>
